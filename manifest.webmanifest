@@ -1,0 +1,21 @@
+{
+  "name": "番茄钟 · 专注统计",
+  "short_name": "番茄钟",
+  "description": "圆环倒计时 + 每日和每周热力图的番茄钟，离线可用，无需登录",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf6f4",
+  "theme_color": "#ff5f57",
+  "categories": ["productivity", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [{ "name": "专注统计", "url": "./#stats" }]
+}
